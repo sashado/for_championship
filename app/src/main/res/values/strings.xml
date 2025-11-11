@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">test</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="on_board1_main">Quick Delivery At Your Doorstep</string>
+    <string name="on_board1_lore">Enjoy quick pick-up and delivery to your destination</string>
+
+    <string name="on_board2_main">Flexible Payment</string>
+    <string name="on_board2_lore">Different modes of payment either before and after delivery without stress</string>
+
+    <string name="on_board3_main">Real-time Tracking</string>
+    <string name="on_board3_lore">Track your packages/items from the comfort of your home till final destination</string>
+
+    <string name="already_have_acc">Already have an account?</string>
+
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="log_in">Log In</string>
+
+    <string name="sign_up_main">Create an account</string>
+    <string name="sign_up_lore">Complete this sign up process to get started</string>
+
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+
+    <string name="sign_up_tick">By ticking this box, you agree to our Terms and conditions and private policy</string>
+    <string name="or_sign_in">or sign in using</string>
+
+    <string name="log_in_main">Welcome Back</string>
+    <string name="log_in_lore">Fill in your email and password to continue</string>
+    <string name="log_in_no">Don`t have an account?</string>
+
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="remember_password">Remember Password</string>
+
+    <string name="forgot_password_main">Forgot Password</string>
+    <string name="forgot_password_lore">Enter your email address</string>
+    <string name="remember_password_back">Remember password? Back to Sign in</string>
+
+    <string name="otp_main">OTP Verification</string>
+    <string name="otp_lore">Enter the 6 digit numbers sent to your email</string>
+    <string name="otp_resend">If you didn`t receive code, resend after </string>
+    <string name="otp_resend_na">If you didn`t receive code, resend </string>
+    <string name="otp_set">Set New Password</string>
+</resources>

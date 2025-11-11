@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".OnBoard2">
+
+    <ImageView
+        android:id="@+id/imageOnBoard2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.2"
+        app:srcCompat="@drawable/flex_payment_lore" />
+
+    <TextView
+        android:id="@+id/mainTextOnBoard2"
+        android:layout_width="266dp"
+        android:layout_height="34dp"
+        android:letterSpacing="0.015"
+        android:lineSpacingExtra="-2sp"
+        android:text="@string/on_board2_main"
+        android:textAlignment="center"
+        android:textColor="@color/primary"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageOnBoard2"
+        app:layout_constraintVertical_bias="0.100000024" />
+
+    <TextView
+        android:id="@+id/loreTextOnBoard2"
+        android:layout_width="273dp"
+        android:layout_height="60dp"
+        android:text="@string/on_board2_lore"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/mainTextOnBoard2"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:id="@+id/btnOnBoard2Skip"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:backgroundTint="@color/white"
+        android:text="@string/skip"
+        android:textColor="@color/primary"
+        android:textSize="16sp"
+        app:cornerRadius="4.7sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/loreTextOnBoard2"
+        app:layout_constraintVertical_bias="0.5"
+        app:strokeColor="@color/primary"
+        app:strokeWidth="1sp" />
+
+    <Button
+        android:id="@+id/btnOnBoard2Next"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:backgroundTint="@color/primary"
+        android:text="@string/next"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        app:cornerRadius="4.7sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.9"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/loreTextOnBoard2"
+        app:layout_constraintVertical_bias="0.5"
+        app:strokeColor="@color/primary"
+        app:strokeWidth="1sp" />
+</androidx.constraintlayout.widget.ConstraintLayout>
